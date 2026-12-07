@@ -3,6 +3,9 @@ layout: post
 title:  "Superpixel-informed Continuous Low-Rank Tensor Representation for Multi-Dimensional Data Recovery"
 date:   2025-8-6 00:00:00 +00:00
 image: /images/sctr.png
+image_webp: /images/sctr.webp
+image_width: 720
+image_height: 704
 categories: research
 author: "<b>Zhizhou Wang</b>, Ruijing Zheng, Zhenyu Wu, Jianli Wang"
 authors: "<b>Zhizhou Wang</b>, Ruijing Zheng, Zhenyu Wu, Jianli Wang"
