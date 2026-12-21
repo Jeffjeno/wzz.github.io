@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "week": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "date_basis": "arXiv first-submission date (UTC)"
+  },
+  "scope": {
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.CV",
+      "cs.RO",
+      "cs.HC",
+      "eess.AS"
+    ],
+    "recall_modes": [
+      "citation"
+    ]
+  },
+  "source_counts": {
+    "arxiv_unique": 3262,
+    "seed_papers": 5,
+    "by_category": {
+      "cs.CL": 507,
+      "cs.AI": 1173,
+      "cs.LG": 1149,
+      "cs.CV": 1008,
+      "cs.RO": 482,
+      "cs.HC": 105,
+      "eess.AS": 29
+    },
+    "semantic_scholar_requested": 3267,
+    "semantic_scholar_indexed": 2603
+  },
+  "candidates": [
+    {
+      "arxiv_id": "2612.22831",
+      "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+      "abstract": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their actions can help or interfere with one another. Across frontier models, we find that larger teams generally build faster, but with diminishing returns. Doubling a jigsaw team from one to two agents yields a median 1.7$\\times$ speedup, compared with 1.2$\\times$ from 16 to 32 agents. Larger tasks benefit more from additional agents, but oversized teams can perform worse. Tasks requiring agents to move objects together take longer, but benefit more from additional agents than tasks without such constraints. ConstructionBench provides a foundation for studying how AI agents coordinate and build together in shared physical environments.",
+      "authors": [
+        "Jasin Cekinmez",
+        "Addison J. Wu",
+        "Thomas L. Griffiths",
+        "Zhuang Liu",
+        "Karthik Narasimhan"
+      ],
+      "affiliations": [
+        "Princeton University"
+      ],
+      "published": "2026-12-14T18:10:32Z",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2612.22831v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.22831v1",
+      "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions.",
+      "topics": [
+        "agent",
+        "multi-agent"
+      ],
+      "cites_existing_papers": [
+        "papers/scaling-agent-systems.md"
+      ],
+      "matched_seeds": [
+        {
+          "arxiv_id": "2512.08296",
+          "title": "Towards a Science of Scaling Agent Systems",
+          "source": "papers/scaling-agent-systems.md"
+        }
+      ],
+      "recall_reasons": [
+        "citation"
+      ]
+    },
+    {
+      "arxiv_id": "2612.28759",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "abstract": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamination; we ask whether an optimized SAS can match those gains on modern backbones. We compare optimized SAS and MAS across reasoning, business automation, document research, and software engineering tasks with Claude Sonnet 4.6 and 5, Gemini 3.8 Flash, and Qwen3-235B. With the newest models tested (Sonnet 5 and Gemini 3.8 Flash), SAS match or beat every MAS across our benchmarks, usually at lower cost (up to three times cheaper) and up to three times lower median latency. In fact, when an optimizer can build either, it explores both but usually returns a SAS, as SAS candidates score best. More generally, on these models, no MAS outperforms running the same workflow in one context, provided the SAS uses the same test-time compute. On SWE-bench Lite, WideSearch, ADRS, and SkyDiscover, our SAS also match or beat human-designed published MAS, including recent systems reporting state-of-the-art or expert-level results. Across all settings, a MAS outperforms the best SAS only on the older or weaker backbones, Sonnet 4.6 and Qwen3-235B, where fresh subagent contexts counteract early stopping or accuracy plateaus on long trajectories. These results support a practical default on modern backbones: optimize a SAS first, and add agents only when a controlled comparison shows that they help.",
+      "authors": [
+        "Max Ruiz Luyten",
+        "Rahul Duggal",
+        "Tomas Pfister",
+        "Mihaela van der Schaar",
+        "Jinsung Yoon"
+      ],
+      "affiliations": [
+        "Google (United States)",
+        "University of Cambridge"
+      ],
+      "published": "2026-12-17T14:17:55Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "url": "https://arxiv.org/abs/2612.28759v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.28759v1",
+      "summary": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)?",
+      "topics": [
+        "agent",
+        "multi-agent"
+      ],
+      "cites_existing_papers": [
+        "papers/scaling-agent-systems.md"
+      ],
+      "matched_seeds": [
+        {
+          "arxiv_id": "2512.08296",
+          "title": "Towards a Science of Scaling Agent Systems",
+          "source": "papers/scaling-agent-systems.md"
+        }
+      ],
+      "recall_reasons": [
+        "citation"
+      ]
+    }
+  ]
+}
